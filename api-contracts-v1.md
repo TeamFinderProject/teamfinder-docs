@@ -2,7 +2,7 @@
 
 - Версия: 1.1, после checkpoint 2
 - Владелец: Участник 1 (Team Lead / Backend)
-- Reviewer: Участник 2 (System Analyst), Участник 3 (Frontend)
+- Ответственные сейчас: `evgeha52` — backend/API, `amrrn` — frontend/BA/UI. Исторические изменения и авторство сохраняются в Git.
 - Машиночитаемый контракт: [`openapi.yaml`](openapi.yaml) — открывается в Swagger UI
 - Связанные документы: [`adr-001-authentication.md`](adr-001-authentication.md), [`business-rules.md`](business-rules.md), [`erd-v1.md`](erd-v1.md), [`ui-design.md`](ui-design.md)
 
@@ -743,7 +743,7 @@ flowchart LR
 
 ## 12. Notifications
 
-Уведомления создаются при каждом событии (новая заявка, решение, закрытие, выход, исключение, смена состояния проекта). В MVP их видно на сайте и они приходят в Telegram, если пользователь подключил бота. Почта и push — к v1.0 через тот же модуль (см. [`architecture-v1.md`](architecture-v1.md)).
+Уведомления создаются при каждом событии (новая заявка, решение, закрытие, выход, исключение, смена состояния проекта). В MVP их видно на сайте и они приходят в Telegram, если пользователь подключил бота. Почта и push не входят в текущий MVP; возможность добавить их через тот же модуль описана в [`architecture-v1.md`](architecture-v1.md).
 
 | Method | Endpoint | Назначение |
 |---|---|---|

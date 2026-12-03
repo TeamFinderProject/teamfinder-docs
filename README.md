@@ -43,6 +43,6 @@ Application не занимает место; действующий Membership 
 | Участник | Ответственность |
 |---|---|
 | [evgeha52](https://github.com/evgeha52) | Team Lead, backend, DevOps; backend-интеграция, данные и материалы показа после изменения состава команды |
-| [amrrn](https://github.com/amrrn) | Frontend, бизнес-анализ, UX/UI; review изменений второго участника |
+| [amrrn](https://github.com/amrrn) | Frontend, бизнес-анализ и UX/UI; согласование изменений по этой области |
 
 Авторство ранее сделанных изменений сохраняется в истории Git. Текущего исполнителя конкретной задачи смотрите в Assignees соответствующей Issue.

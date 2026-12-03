@@ -1,8 +1,7 @@
 # TeamFinder — Use Cases v1
 
 - Версия: 1.1, после checkpoint 2
-- Владелец: Участник 3 (Business Analyst)
-- Reviewer: Участник 2 (PM / System Analyst)
+- Ответственные сейчас: `amrrn` — бизнес-анализ и сценарии, `evgeha52` — проверка соответствия backend/API.
 - Связанные документы: `business-requirements.md`, `business-rules.md`, `teamfinder-v1-requirements.md`, `use-case-diagram.md`, `api-contracts-v1.md`
 
 ---
@@ -503,7 +502,7 @@ API: `POST /api/applications/{applicationId}/withdraw`.
 3. Пользователь переходит по уведомлению к проекту.
 4. Система отмечает открытое уведомление прочитанным. Кнопка «Прочитать все» отмечает все сразу.
 
-Если пользователь подключил Telegram (UC-18), те же уведомления приходят в чат с ботом. Почта и push — к v1.0.
+Если пользователь подключил Telegram (UC-18), те же уведомления приходят в чат с ботом. Почта и push не реализованы в текущем MVP и остаются возможным дальнейшим развитием.
 
 API: `GET /api/notifications`, `POST /api/notifications/{notificationId}/read`, `POST /api/notifications/read-all`.
 

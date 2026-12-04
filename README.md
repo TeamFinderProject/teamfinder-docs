@@ -23,8 +23,8 @@ Checkpoint 3 защищён. Основная ветка репозиторие�
 | Интерфейс | [UI Design](ui-design.md), [экспорты экранов](ui/), [Figma](https://www.figma.com/design/Q44zk3J1QJNeWsQDKUcoNT) |
 | API и вход | [API-контракт](api-contracts-v1.md), [OpenAPI](openapi.yaml), [ADR авторизации](adr-001-authentication.md) |
 | Разработка | [Архитектура](architecture-v1.md), [Git workflow](git-workflow.md), [Roadmap](roadmap.md), [история изменений](CHANGELOG.md) |
-| Демонстрация | [Инструкция запуска](demo-guide.md), [вопросы и ответы](defense-notes.md) |
-| После checkpoint 3 | [Замечания преподавателя и подготовка к защите](checkpoint-3-feedback.md) |
+| Демонстрация | [Инструкция запуска](demo-guide.md), [пояснения к архитектурным решениям](defense-notes.md) |
+| Развитие | [Технические улучшения после MVP](engineering-notes.md) |
 
 ## Основной сценарий
 

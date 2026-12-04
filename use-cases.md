@@ -1,7 +1,8 @@
 # TeamFinder — Use Cases v1
 
 - Версия: 1.1, после checkpoint 2
-- Ответственные сейчас: `amrrn` — бизнес-анализ и сценарии, `evgeha52` — проверка соответствия backend/API.
+- Владелец: [amrrn](https://github.com/amrrn) — участник 3, бизнес-аналитик.
+- Проверяющий: [apathyxdsxd](https://github.com/apathyxdsxd) — участник 2, руководитель проекта / системный аналитик.
 - Связанные документы: `business-requirements.md`, `business-rules.md`, `teamfinder-v1-requirements.md`, `use-case-diagram.md`, `api-contracts-v1.md`
 
 ---

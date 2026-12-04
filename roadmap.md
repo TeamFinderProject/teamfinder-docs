@@ -26,7 +26,8 @@
 
 | Участник | Область |
 |---|---|
-| evgeha52 | Team Lead, backend, DevOps, API и архитектура; данные, миграции и интеграция после изменения состава команды |
+| evgeha52 | Team Lead, backend, DevOps, API и архитектура |
+| apathyxdsxd | Project Manager, Database Engineer, System Analyst |
 | amrrn | Frontend, бизнес-анализ, UX/UI, согласование сценариев |
 | Оба участника | Review друг друга, совместная проверка приложения, материалы финальной защиты |
 

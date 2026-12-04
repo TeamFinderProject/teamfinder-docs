@@ -2,7 +2,8 @@
 
 - Версия: 1.1, после checkpoint 2
 - Владелец: Участник 1 (Team Lead / Backend)
-- Ответственные сейчас: `evgeha52` — backend/API, `amrrn` — frontend/BA/UI. Исторические изменения и авторство сохраняются в Git.
+- Владелец: [evgeha52](https://github.com/evgeha52) — участник 1, Team Lead / Backend.
+- Проверяющие: [apathyxdsxd](https://github.com/apathyxdsxd) — участник 2, системный аналитик; [amrrn](https://github.com/amrrn) — участник 3, Frontend.
 - Машиночитаемый контракт: [`openapi.yaml`](openapi.yaml) — открывается в Swagger UI
 - Связанные документы: [`adr-001-authentication.md`](adr-001-authentication.md), [`business-rules.md`](business-rules.md), [`erd-v1.md`](erd-v1.md), [`ui-design.md`](ui-design.md)
 

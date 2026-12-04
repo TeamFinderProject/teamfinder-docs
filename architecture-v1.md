@@ -2,7 +2,7 @@
 
 - Версия: 1.1, после checkpoint 2
 - Владелец: Участник 1 (Team Lead / Backend / DevOps)
-- Reviewer: amrrn (текущая команда)
+- Reviewer: [apathyxdsxd](https://github.com/apathyxdsxd) — участник 2, системный аналитик.
 - Схемы нарисованы на Mermaid прямо в тексте, GitHub показывает их как картинки. Старую схему из Excalidraw убрали, чтобы не было двух разных версий
 
 ## 1. Архитектурный стиль

@@ -24,6 +24,7 @@ Checkpoint 3 защищён. Основная ветка репозиторие�
 | API и вход | [API-контракт](api-contracts-v1.md), [OpenAPI](openapi.yaml), [ADR авторизации](adr-001-authentication.md) |
 | Разработка | [Архитектура](architecture-v1.md), [Git workflow](git-workflow.md), [Roadmap](roadmap.md), [история изменений](CHANGELOG.md) |
 | Демонстрация | [Инструкция запуска](demo-guide.md), [вопросы и ответы](defense-notes.md) |
+| После checkpoint 3 | [Замечания преподавателя и подготовка к защите](checkpoint-3-feedback.md) |
 
 ## Основной сценарий
 

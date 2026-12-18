@@ -1,8 +1,7 @@
 # TeamFinder — UI-дизайн v1
 
 - Версия: 1.1, после checkpoint 2
-- Владелец: Участник 3 (Frontend / Designer / BA)
-- Reviewer: Участник 1 (Team Lead / Backend)
+- Ответственная сейчас: `amrrn` — frontend/UX/UI/BA; backend-соответствие проверяет `evgeha52`.
 - Связанные документы: `use-cases.md`, `business-rules.md`, `teamfinder-v1-requirements.md`, `api-contracts-v1.md`
 - Макет: https://www.figma.com/design/Q44zk3J1QJNeWsQDKUcoNT (файл «TeamFinder UI v1»)
 - Экспорт экранов: `ui/` в этом репозитории
@@ -336,7 +335,7 @@ flowchart LR
 
 Данные: `GET /api/notifications`, `POST /api/notifications/{id}/read`, `POST /api/notifications/read-all`.
 
-Те же уведомления приходят в Telegram, если пользователь подключил бота в профиле (S-02, UC-18). Push и письма на почту — в v1.0.
+Те же уведомления приходят в Telegram, если пользователь подключил бота в профиле (S-02, UC-18). Push и письма на почту не входят в текущий MVP.
 
 ---
 
